@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Costco</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css" media="all">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/teleneo-office">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700,900">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
+
+
+<body>
+
+
+    <!--navbar Start here---->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.svg" alt="T-Mobile" width="52" height="52" class="d-none d-lg-block d-xl-block">
+                <img src="images/costco-with-tmobile.png" alt="T-Mobile" class="mobile-costco-logo">
+            </a>
+            <div class="right-mobile-header d-flex gap-1">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="plans.html" role="button">Plans
+                            <!--<i class="fa fa-angle-down"></i>--></a>
+                        <!--<ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="plans.html">Unlimited Phone Plans</a></li>
+                            <li><a class="dropdown-item" href="#">Military & Veterans</a></li>
+                            <li><a class="dropdown-item" href="#">First Responder</a></li>
+                            <li><a class="dropdown-item" href="#">Home Internet Plans</a></li>
+                            <li><a class="dropdown-item" href="#">Watch &amp; Tablet Plans</a></li>
+                            <li><a class="dropdown-item" href="#">Prepaid Phone Plans</a></li>
+                        </ul>-->
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="device-list.html" role="button">Phones
+                            <!--<i class="fa fa-angle-down"></i>--></a>
+                        <!--<ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="device-list.html">Cell Phones</a></li>
+                            <li><a class="dropdown-item" href="#">5G Phones</a></li>
+                            <li><a class="dropdown-item" href="#">Tablets</a></li>
+                        </ul>-->
+                    </li>
+                </ul>
+
+                <form class="d-flex">
+                    <!-- <a href="#" class="icon-link"><i class="fa fa-search"></i> <span>Search</span></a> -->
+                    <a href="cart.html" class="icon-link cart-icon"><i class="fa fa-shopping-cart"></i>
+                        <span>Cart</span></a>
+                    <img src="images/costco-logo.jpg" alt="Costco Logo" class="costco-logo d-none d-lg-block d-xl-block">
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- cart body -->
+
+    <div class="cart-container">
+        <div class="cart-promo-banner"> For a limited time, save 10% on your device connection charge when activating a new line online.</div>
+        <div class="cart-header mt-3">
+            <h1 class="marB10">Your cart</h1>
+            <p>Review your order, then continue to checkout.</p>
+        </div>
+
+        <div class="cart-content">
+            <div class="cart-items">
+                <div class="cart-item-header">
+                    <h5>2 item in your cart</h5>
+                    <small>2 phone line</small>
+                </div>
+
+                <div class="cart-item">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div class="d-flex justify-content-between gap-4">
+                            <div class="item-badge">New phone line</div>
+                            <div class="item-badge">Activating by eSIM</div>
+                        </div>
+                        <div class="delet-btn">
+                            <i class="fa fa-trash" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <div class="poduct-title-info d-flex gap-4">
+                            <div class="cart-product">
+                                <img src="https://cdn.tmobile.com/content/dam/t-mobile/en-p/cell-phones/apple/Apple-iPhone-17-Pro/Cosmic-Orange/Apple-iPhone-17-Pro-Cosmic-Orange-frontimage_v1.png" alt="iPhone 17 Pro">
+                            </div>
+                            <div class="cart-product-details">
+                                <h3>iPhone 17 Pro</h3>
+                                <p>256GB, Cosmic Orange</p>
+                                <p class="mt-2" style="border-bottom:2px solid #161616;font-size:12px;line-height:15px;display:inline-block;">Trade in my old device</p>
+                                <p class="mt-2"> Experience More plan<br><a href="#" class="changePlnBtn"><u>Change plan</u></a></p>
+                            </div>
+                        </div>
+                        <div class="cart-product-price d-flex gap-4 text-end">
+                            <div class="total-due-today">
+                                <p>
+                                    <small><strong>Total</strong> due today</small><br>
+                                    <span style="font-weight:600; font-size: 16px;">$10.00</span>
+                                </p>
+                            </div>
+                            <div class="total-due-monthly text-end">
+                                <p>
+                                    <small><strong>Total</strong> Monthly</small><br>
+                                    <span style="font-weight:600; font-size: 16px;">$130.84</span><br>
+                                    <small style="font-size: 11px;">+ taxes & fees</small>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- after varify imei number -->
+                    <div class="promotional">
+                        <h4><strong>Promotional value ($415.00)</strong></h4>
+                        <div class="trade-in-row d-flex justify-content-between">
+                            <h4><strong>Trade-in credit</strong></h4>
+                            <h4><strong>$80.00</strong></h4>
+                        </div>
+                        <p>One time credit after device is recieved.</p>
+                        <div class="trade-in-row d-flex justify-content-between">
+                            <h4><strong>Recurring promotional credit</strong></h4>
+                            <h4><strong>$335.00</strong></h4>
+                        </div>
+                        <p>$13.96 off your bill for 24 months</p>
+                        <hr>
+                        <div class="trade-in-row d-flex justify-content-between">
+                            <h4><strong>Total savings</strong></h4>
+                            <h4><strong>$415.00</strong></h4>
+                        </div>
+                    </div>
+                    <!-- collapse button -->
+                    <div class="show-hide-details text-center">
+                        <button class="details-toggle show-price-details" onclick="togglePriceOne()" id="togglePriceBtnOne">
+                            Show pricing details <i class="fa fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <!-- see price details -->
+                    <div class="pricing-details" id="pricingDetailsContentOne" style="display: none;">
+                        <div class="pricing-row">
+                            <div class="label">
+                                <strong>iPhone 17 Pro</strong><br><small>256GB, Cosmic Orange</small>
+                            </div>
+                            <div class="value d-flex gap-4">
+                                <div class="due-today">
+                                    <p>Due today<br><strong>$0.00</strong></p>
+                                </div>
+                                <div class="monthly-price">
+                                    <p>Monthly<br><strong>$45.84</strong><br><small>for 24 mos.</small></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pricing-row">
+                            <div class="label">
+                                <strong>Device Connection Charge</strong><br>
+                                <small class="changePlnBtn text-decoration-underline">See Details 
+                                    <sup><i class="fa fa-exclamation-circle" aria-hidden="true" style="color:#6a6a6f; font-size: 10px;"></i></sup>
+                                </small>
+                            </div>
+                            <div class="value d-flex gap-4">
+                                <div class="due-today">
+                                    <p class="sub-para">Due today<br><strong>$10.00</strong></p>
+                                </div>
+                                <div class="due-today">
+                                    <!-- <p>Monthly<br><strong></strong></p> -->
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="pricing-row">
+                            <div class="label"><strong>Experience More Plan</strong></div>
+                            <div class="value">
+                                <div class="monthly-price">
+                                    <p>Monthly<br><strong>$63.89</strong><br><small>+ taxes & fees</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pricing-row">
+                            <div class="label">
+                                <strong>Add-ons</strong><br>
+                                <small class="text-decoration-underline">Select from recommended services.
+                                    <sup><i class="fa fa-exclamation-circle" aria-hidden="true" style="color:#6a6a6f; font-size: 10px;"></i></sup>
+                                </small>
+                            </div>
+                            <div class="value"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div class="d-flex justify-content-between gap-4">
+                            <div class="item-badge">New phone line</div>
+                            <div class="item-badge">Activating by eSIM</div>
+                        </div>
+                        <div class="delet-btn">
+                            <i class="fa fa-trash" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <div class="poduct-title-info d-flex gap-4">
+                            <div class="cart-product">
+                                <img src="https://cdn.tmobile.com/content/dam/t-mobile/en-p/cell-phones/apple/Apple-iPhone-Air/Sky-Blue/Apple-iPhone-Air-Sky-Blue-thumbnail.png" alt="iPhone air">
+                            </div>
+                            <div class="cart-product-details">
+                                <h3>iPhone Air</h3>
+                                <p>256GB, Sky Blue</p>
+                                <p class="mt-2" style="border-bottom:2px solid #161616;font-size:12px;line-height:15px;display:inline-block;">Trade in my old device</p>
+                                <p class="mt-2">Experience More plan<br> <a href="#" class="changePlnBtn">Change plan</a></p>
+                            </div>
+                        </div>
+                        <div class="cart-product-price d-flex gap-4 text-end">
+                            <div class="total-due-today">
+                                <p>
+                                    <small><strong>Total</strong> due today</small><br>
+                                    <span style="font-weight:600; font-size: 16px;">$10.00</span>
+                                </p>
+                            </div>
+                            <div class="total-due-monthly text-end">
+                                <p>
+                                    <small><strong>Total</strong> Monthly</small><br>
+                                    <span style="font-weight:600; font-size: 16px;">$96.67</span><br>
+                                    <small style="font-size: 11px;">+ taxes &amp; fees</small>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- after varify imei number -->
+                    <div class="promotional d-none">
+                        <h4><strong>Promotional value ($415.00)</strong></h4>
+                        <div class="trade-in-row d-flex justify-content-between">
+                            <h4><strong>Trade-in credit</strong></h4>
+                            <h4><strong>$80.00</strong></h4>
+                        </div>
+                        <p>One time credit after device is recieved.</p>
+                        <div class="trade-in-row d-flex justify-content-between">
+                            <h4><strong>Recurring promotional credit</strong></h4>
+                            <h4><strong>$335.00</strong></h4>
+                        </div>
+                        <p>$13.96 off your bill for 24 months</p>
+                        <hr>
+                        <div class="trade-in-row d-flex justify-content-between">
+                            <h4><strong>Total savins</strong></h4>
+                            <h4><strong>$415.00</strong></h4>
+                        </div>
+                    </div>
+                    <!-- collapse button -->
+                    <div class="show-hide-details text-center">
+                        <button class="details-toggle show-price-details" onclick="togglePriceTwo()"
+                            id="togglePriceBtnTwo">
+                            Show pricing details <i class="fa fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <!-- see price details -->
+                    <div class="pricing-details" id="pricingDetailsContentTwo" style="display: none;">
+                        <div class="pricing-row">
+                            <div class="label">
+                                <strong>iPhone Air</strong><br><small>256GB, Cosmic Orange</small>
+                            </div>
+                            <div class="value d-flex gap-4">
+                                <div class="due-today">
+                                    <p>Due today<br><strong>$0.00</strong></p>
+                                </div>
+                                <div class="monthly-price">
+                                    <p>Monthly<br><strong>$45.84</strong><br><small>for 24 mos.</small></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pricing-row">
+                            <div class="label">
+                                <strong>Device Connection Charge</strong><br><small
+                                    class="changePlnBtn text-decoration-underline">See
+                                    Details <sup><i class="fa fa-exclamation-circle" aria-hidden="true"
+                                            style="color:#6a6a6f; font-size: 10px;"></i></sup></small>
+                            </div>
+                            <div class="value d-flex gap-4">
+                                <div class="due-today">
+                                    <p class="sub-para">Due today<br><strong>$10.00</strong></p>
+                                </div>
+                                <div class="due-today">
+                                    <!-- <p>Monthly<br><strong></strong></p> -->
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="pricing-row">
+                            <div class="label"><strong>Experience More Plan</strong></div>
+                            <div class="value">
+                                <div class="monthly-price">
+                                    <p>Monthly<br><strong>$63.89</strong><br><small>+ taxes & fees</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pricing-row">
+                            <div class="label">
+                                <strong>Add-ons</strong><br><small class="text-decoration-underline">
+                                    Select from recommended services.<sup><i class="fa fa-exclamation-circle"
+                                            aria-hidden="true" style="color:#6a6a6f; font-size: 10px;"></i></sup>
+                                </small>
+                            </div>
+                            <div class="value"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--<div class="add-another">
+                    <h3>Add another line</h3>
+                    <div class="add-options">
+                        <div class="add-option">
+                            <div class="add-another-card">
+                                <img src="images/smartphone-1.png" class="thumbnails">
+                                <h5 class="mt-2 magnetaClr"><b>Bring your own<br>device</b></h5>
+                            </div>
+                        </div>
+                        <div class="add-option">
+                            <div class="add-another-card">
+                                <img src="images/shop-1.png" class="thumbnails">
+                                <h5 class="mt-2 magnetaClr"><b>Shop phones</b></h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>-->
+            </div>
+
+            <div class="sidebar">
+              
+                <div class="savings-card">
+                    <div class="saving-card-title">
+                        <h5>Your savings</h5>
+                        <a href="#"
+                            style="border-bottom: 2px solid #161616; font-size: 12px; line-height: 15px; display: inline-block;"
+                            class="text-decoration-none">Have
+                            a promo code?</a>
+                    </div>
+
+                    <div class="mt-1">
+                        <div class="savings-item">
+                            <div class="text-center">
+                                <span>Today's savings</span>
+                                <span class="amount">- $0.00</span>
+                            </div>
+                            <div class="text-center">
+                                <img src="images/devider.jpg" alt="|"
+                                    style="height: 40px; width: 1px; background: #e0e0e0;">
+                            </div>
+                            <div class="text-center">
+                                <span>Monthly savings</span>
+                                <span class="amount">- $5.00</span>
+                            </div>
+                        </div>
+                        <div class="savings-item">
+                            <p class="marB0">Future savings - <span style="color:#308b02; font-weight: 900;">$0.00</span></p>
+                        </div>
+                    </div>
+
+                    <div class="see-more-serving text-center">
+                        <button class="cart-see-details-toggle" id="seeDeToggleBtn">
+                            <span class="toggle-text">See details</span>
+                            <i class="fa fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <!-- see details content -->
+                    <div class="mt-3" id="seeDetailsContent">
+                        <div class="savings-line">
+                            <h3 class="" style="font-size:16px; font-weight: 800; margin-top:9px;">Today’s savings</h3>
+                            <p class="amountGreen text-end" style="font-size:16px;line-height: 1;">- $0.00 <br><span
+                                    style="color:#616161; font-size:12px;font-weight: 400;">Instant</span></p>
+                        </div>
+                        <hr>
+                        <div class="savings-line">
+                            <span class="marT0 fw-bold" style="font-size:15px;">Monthly savings</span>
+                            <span class="amount amountGreen" style="font-size: 15px;">- $5.00</span>
+                        </div>
+                        <div class="savings-line" style="margin-top:-22px">
+                            <span class="marT0" style="font-size:13px;">AutoPay discounts 
+                                <sup><i class="fa fa-exclamation-circle" aria-hidden="true" style="color:#6a6a6f; font-size: 9px;"></i></sup>
+                            </span>
+                            <span class="amount" style="font-size: 13px;">- $5.00</span>
+                        </div>
+                        <hr>
+                        <div class="savings-line">
+                            <p class="marT0 fw-bold" style="font-size:15px;line-height: 1.5;">Future savings<br>
+                            <span style="font-size:12px; font-weight: 300;">* These are not included in your subtotals</span></p>
+                            <span class="amount amountGreen" style="font-size: 15px;">- $0.00</span>
+                        </div>
+                    </div>
+
+
+                </div>
+                <!-- summery box -->
+                <div class="summary-card">
+                    <h5>Order summary</h5>
+                    <p style="font-size:12px;line-height:18px;">Device payment amounts shown for well-qualified customers. <a href="#" class="changePlnBtn"> See what you qualify for</a>.</p>
+
+                    <hr>
+
+                    <h3 class="marB0">One-time Charge</h3>
+
+                    <div class="charge-row">
+                        <p class="marT0" style="color:gray;">
+                            <small>Device Connection Charge 
+                                <sup><i class="fa fa-exclamation-circle" aria-hidden="true" style="color:#6a6a6f; font-size: 10px;"></i></sup>
+                            </small>
+                        </p>
+                        <span><strong><s>$10.00</s> $10.00</strong></span>
+                    </div>
+
+                    <h4 class="marB0 marT20">Shipping</h4>
+                    <div class="shipping-row marT0 marB0">
+                        <p class="marT0" style="color:gray;"><small>Estimated ship date 09/29 - 10/06</small></p>
+                        <span class="marT0 fw-bold">FREE</span>
+                    </div>
+
+                    <h4 class="marB0 marT10">Estimatd Taxes</h4>
+                    <div class="shipping-row marT0">
+                        <p class="marT0"style="color:gray;" ><small>Calculated in checkout</small></p>
+                        <span class="marT0 fw-bold">-</span>
+                    </div>
+
+
+                    <div class="total-savings">
+                        <div class="savings-line align-items-center">
+                            <h3 style="margin:1px 0 1px;font-weight:800;font-size:16px;">Total savings</h3>
+                            <span class="amountGreen" style="font-size:16px;">- $5.00</span>
+                        </div>
+                        <div class="savings-line">
+                            <span class="marT0">Today's savings</span>
+                            <span class="amount">- $0.00</span>
+                        </div>
+                        <div class="savings-line">
+                            <span class="marT0">Monthly savings</span>
+                            <span class="amount">- $0.00</span>
+                        </div>
+                        <div class="savings-line">
+                            <span class="marT0">Future savings</span>
+                            <span class="amount">- $0.00</span>
+                        </div>
+                    </div>
+
+                    <div class="subtotal">
+                        <div class="subtotal-row d-flex gap-3">
+                            <div class="sub-total">
+                                <span class="label">Subtotal</span>
+                            </div>
+                            <div class="prices d-flex gap-3 text-end">
+                                <div class="retail-price">
+                                    <p>
+                                        <b>Total</b> due today<br><span>$10.00</span><br>
+                                        <small>down + tax </small>
+                                    </p>
+                                </div>
+
+                                <div class="retail-price">
+                                    <p>
+                                        <b>Total</b> monthly<br><span>$130.84</span><br>
+                                        <small>+ taxes & fees</small>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="checkout-actions text-end">
+                    <!--<a href="javascript:;" class="">Save cart and checkout later <i class="fa fa-chevron-right"></i></a>-->
+                    <a href="checkout.html" class="btn btn-checkout">Begin checkout <i class="fa fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!----Cart Fixed bottom --->
+    <div class="sticky-bar">
+        <div class="sticky-note">If you cancel entire account, credits may stop and balance on required finance agreement may be due; contact <br class="hiddenTab" />us. Bill credits end if you pay off device early. <a href="javascript:;">T-Mobile Return Policy</a></div>
+
+        <div class="price-details">
+            <div class="price-box">
+                <b>Total</b> due today <span>$10.00</span>
+                <div style="font-size:12px;"> down + tax</div>
+            </div>
+            <div class="price-box">
+                <b>Total</b> monthly <span>$130.84</span>
+                <div style="font-size:12px;">+ taxes &amp; fees</div>
+            </div>
+        </div>
+        <div class="begain-button">
+            <a href="checkout.html" class="btn btn-primary">Begin checkout</a>
+        </div>
+    </div>
+
+
+
+
+
+    <!----footer start here---->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About T-Mobile</h3>
+                <ul>
+                    <li><a href="javascript:;">Our Story</a></li>
+                    <li><a href="javascript:;">T-Mobile Careers</a></li>
+                    <li><a href="javascript:;">Privacy Center</a></li>
+                    <li><a href="javascript:;">Newsroom</a></li>
+                    <li><a href="javascript:;">Corporate Responsibility</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Additional support</h3>
+                <ul>
+                    <li><a href="javascript:;">View Return policy</a></li>
+                    <li><a href="javascript:;">Contact us</a></li>
+                    <li><a href="javascript:;">Billing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Follow T-Mobile</h3>
+                <div class="social-icons">
+                    <a href="javascript:;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path d="M194.4 211.7a53.3 53.3 0 1 0 59.2 88.6 53.3 53.3 0 1 0 -59.2-88.6zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12-18.1-7.1-57.6-6.8-83.1-6.5-4.1 0-7.9 .1-11.2 .1s-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2 0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2 2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5 4.1 0 7.9-.1 11.2-.1s7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5 6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83 0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83-2.7-6.9-6.8-13.1-12-18.4l0 .2zm-67.1 44.5c18.1 12.1 30.6 30.9 34.9 52.2s-.2 43.5-12.3 61.6c-6 9-13.7 16.6-22.6 22.6s-19 10.1-29.6 12.2c-21.3 4.2-43.5-.2-61.6-12.3s-30.6-30.9-34.9-52.2 .2-43.5 12.2-61.6 30.9-30.6 52.2-34.9 43.5 .2 61.6 12.2l.1 0zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1 2.6-7.1 5.2-9.8 6.1-4.5 9.8-5.2 7.6-.4 11.1 1.1 6.5 3.9 8.6 7 3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2-3.9 3.2-6.2 4.2-4.8 1.5-7.3 1.5c-3.8 0-7.5-1.1-10.6-3.2l-.1 0zM448 96c0-35.3-28.7-64-64-64L64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320zM357 389c-18.7 18.7-41.4 24.6-67 25.9-26.4 1.5-105.6 1.5-132 0-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132 1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0 25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9-1.3 25.6-7.1 48.3-25.8 67l0 .1z" />
+                        </svg>
+                    </a>
+                    <a href="javascript:;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l98.2 0 0-145.8-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 145.8 129 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32z" />
+                        </svg>
+                    </a>
+                    <a href="javascript:;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z" />
+                        </svg>
+                    </a>
+                    <a href="javascript:;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                            <path d="M581.7 188.1C575.5 164.4 556.9 145.8 533.4 139.5C490.9 128 320.1 128 320.1 128C320.1 128 149.3 128 106.7 139.5C83.2 145.8 64.7 164.4 58.4 188.1C47 231 47 320.4 47 320.4C47 320.4 47 409.8 58.4 452.7C64.7 476.3 83.2 494.2 106.7 500.5C149.3 512 320.1 512 320.1 512C320.1 512 490.9 512 533.5 500.5C557 494.2 575.5 476.3 581.8 452.7C593.2 409.8 593.2 320.4 593.2 320.4C593.2 320.4 593.2 231 581.8 188.1zM264.2 401.6L264.2 239.2L406.9 320.4L264.2 401.6z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const seeToggleBtn = document.getElementById('seeDeToggleBtn');
+        const SeeDetails = document.getElementById('seeDetailsContent');
+
+        seeToggleBtn.addEventListener('click', () => {
+            if (SeeDetails.style.display === 'none' || SeeDetails.style.display === '') {
+                SeeDetails.style.display = 'block';
+                seeToggleBtn.innerHTML = 'Hide details <i class="fa fa-chevron-up"></i>';
+            } else {
+                SeeDetails.style.display = 'none';
+                seeToggleBtn.innerHTML = 'See details <i class="fa fa-chevron-down"></i>';
+            }
+        });
+    </script>
+
+
+    <!--<script type="text/javascript" src="js/jquery.min.js"></script> -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+
+
+</body>
+
+</html>
