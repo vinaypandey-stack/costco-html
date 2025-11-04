@@ -696,13 +696,12 @@
                 <button class="close-btn" onclick="closePopup()">×</button>
             </div>
 
-            <div class="popup-content">
+            <div class="popup-content popup-scroll-area">
                 <!-- View 1: IMEI Input -->
                 <div class="view active" id="view1">
                     <div class="p-content">
                         <h2>Let's get your trade-in details</h2>
-                        <button class="link-button fw-bold" onclick="showView('view2')">Select phone make and model
-                            instead</button>
+                        <button class="link-button fw-bold" onclick="showView('view2')">Select phone make and model instead</button>
                     </div>
 
                     <div class="input-group" style="margin-top: 30px;">
@@ -715,8 +714,9 @@
                     </div>
 
                     <button class="continue-btn" id="continueBtn1" disabled
-                        onclick="proceedToVerifyDevice()">Continue</button>
+                        onclick="proceedToVerifyDevice1()">Continue</button>
                 </div>
+
 
                 <!-- View 2: Manual Input -->
                 <div class="view" id="view2">
@@ -938,8 +938,66 @@
                     </div>
 
                     <div class="btn-group-custom verify-btn-group">
-                        <button class="btn verify-no-btn verify-yes-btn" onclick="showView('view8')">No</button>
-                       
+                        <button class="btn verify-no-btn verify-yes-btn" onclick="showView('view8')">No</button>                       
+                        <button class="btn verify-yes-btn" style="margin: 0;" onclick="showView('view7')">Yes</button>
+                    </div>
+
+                    <div style="margin-top: 16px;">
+                        <button class="link-button" style="font-size: 14px; font-weight: 600;"
+                            onclick="showView('view10')">Have trade-in questions?</button>
+                    </div>
+
+                    <p style="font-size: 12px; margin-top: 20px; line-height: 1.5;">
+                        Limited-time offer. Trade-in qualifying device for one-time credit towards existing Equipment
+                        Installment Plan balance or customer bill; may take several billing cycles to receive credit.
+                        Trade-ins are final. Trade-in amount may be adjusted based on evaluation of device condition on
+                        receipt.
+                        <button class="link-button" style="font-size: 12px;">See full details</button>
+                    </p>
+                </div>
+                
+                <!-- View 66: very device 2 -->
+                 <div class="view" id="view66">
+                    <div class="p-content">
+                        <h2>Verify your trade-in device</h2>
+                    </div>
+
+                    <div class="device-info">
+                        <div class="device-icon"><img
+                                src="https://cdn.tmobile.com/images/png/products/phones/Apple-iPhone-12-Black/170x250.png"
+                                width="70px"></div>
+                        <div class="device-details">
+                            <h4>Your trade-in device</h4>
+                            <p id="deviceName">iPhone 12 | 64 GB</p>
+                            <!-- <button class="link-button" onclick="showView('view22')">Edit details</button> -->
+                             <button class="link-button" onclick="showView('view1')">Edit details</button>
+
+                        </div>
+                    </div>
+
+                    <h4 style="margin-top: 40px; margin-bottom: 35px; font-size:20px; font-weight:700; ">Does this
+                        device meet the following conditions?
+                    </h4>
+
+                    <ul style="padding-left: 20px; margin-bottom: 15px;" class="verify-trad-list">
+                        <li>The device stays powered on</li>
+                        <li>The screen on my device is free of cracks (Scratches and scuffs
+                            are acceptable)</li>
+                        <li>The device has no liquid or moisture damage</li>
+                        <li>Find My iPhone must be turned off</li>
+                    </ul>
+
+                    <button class="link-button"
+                        style="margin-top:30px; margin-bottom: 20px; font-size:14px; font-weight: 600;">
+                        <a href="device-troubleshooting.html" target="_blank" class="text-decoration-none text-dark">Learn more about qualifying conditions</a> </button>
+
+                    <div class="info-box">
+                        <div class="info-icon"><i class="fa fa-exclamation-circle" aria-hidden="true"></i></div>
+                        <div>If you select "No," your trade-in device may still qualify for great deals.</div>
+                    </div>
+
+                    <div class="btn-group-custom verify-btn-group">
+                        <button class="btn verify-no-btn verify-yes-btn" onclick="showView('view8')">No</button>                       
                         <button class="btn verify-yes-btn" style="margin: 0;" onclick="showView('view7')">Yes</button>
                     </div>
 
@@ -990,7 +1048,55 @@
                     </div>
 
                     <div class="btn-group-custom">
-                        <button class="continue-btn" style="margin: 0;" onclick="showView('view10')">Accept & continue</button>
+                        <button class="continue-btn" style="margin: 0;"><a href="device-details.html" class="text-white text-decoration-none">Accept & continue</a></button>
+                        <button class="skip-link" onclick="closePopup()">Skip trade in</button>
+                    </div>
+                </div>
+
+                <!-- View 77: Eligible Full Value not verified-->
+                 <div class="view" id="view77">
+                    <div class="price-display">
+                        <h2 style="font-size: 24px; font-weight: 600; width: 80%; margin:0 auto;">Great news! You're
+                            eligible for the full promotional value of</h2>
+                        <h1>$550.00*</h1>
+                        <p style="font-size:24px; font-weight: 700; margin-bottom: 10px; color:#000;">Offer won't last,
+                            take advantage today.</p>
+                        <p style="font-size:24px; font-weight: 700; margin-bottom: 10px; color:#000;">Estimated total
+                            promotional savings with trade-in.</p>
+                        <p style="font-size: 14px; color: #2c2c2c; margin-top: 10px;">Trade-in value without promotion
+                            is $80.00</p>
+                    </div>
+
+                    <p style="font-size: 14px; color: #333; margin-bottom: 20px; line-height: 1.6;" class="text-center">
+                        Device in good condition with new line and GO5G Next plan when paying monthly. Actual value is determined when your device is received.
+                    </p>
+
+                    <div class="device-card mb-5">
+                        <div class="device-image">📱</div>
+                        <div>
+                            <h4 style="font-size: 14px; color: #222; margin: 0; font-weight: 600;">Your trade-in device</h4>
+                            <p style="font-size: 16px; font-weight: 600; margin: 5px 0 0 0;" id="deviceName2">iPhone 12
+                                | 64 GB</p>
+                        </div>
+                    </div>
+
+                    <!-- IMEI input section -->
+                    <div class="imeisection-view9 mb-4" style="margin-top: 15%;">
+                        <label for="imeiDamage" class="imei-label view9-imei-lable">Enter the 15-digit IMEI number *</label>
+                        <input type="text" id="imeiDamage" maxlength="15" value="358259426753794" class="imei-input">
+                        <p class="imei-helper">
+                            <strong>Dial *#06#</strong> to get your IMEI, or
+                            <button class="link-button" onclick="showView('view3')">find it in phone settings</button>
+                        </p>
+                    </div>
+
+                    <hr class="trade-divider mt-5">
+                    <div style="margin: 30px 0;">
+                        <button class="link-button" onclick="showView('view10')">Have trade-in questions?</button>
+                    </div>
+
+                    <div class="btn-group-custom">
+                        <button class="continue-btn" style="margin: 0;"><a href="device-details.html" class="text-white text-decoration-none">Accept & continue</a></button>
                         <button class="skip-link" onclick="closePopup()">Skip trade in</button>
                     </div>
                 </div>
@@ -1072,7 +1178,7 @@
 
                     <div class="input-group">
                         <label for="imeiDamage">Enter device IMEI to confirm device details</label>
-                        <input type="text" id="imeiDamage" maxlength="15" value="">
+                        <input type="text" id="imeiDamage" maxlength="15" value="358259426753794">
                         <div class="helper-text">
                             <strong>Dial *#06#</strong> to get your IMEI, or <button class="link-button" onclick="showView('view3')">find
                                 it in phone settings</button>
@@ -1081,7 +1187,7 @@
 
                     <div class="btn-group-custom">
                         <button class="continue-btn" style="margin: 0;" id="continueDamage" disabled
-                            onclick="showView('view9')">Continue</button>
+                            onclick="showView('view77')">Continue</button>
                             <!-- <button class="continue-btn" style="margin: 0;" id="continueDamage" disabled
                             onclick="showView('view7')">Continue</button> -->
                         <button class="skip-link" onclick="showView('view9')">My device is in good condition</button>
@@ -1188,8 +1294,8 @@
                 <div class="view" id="view10">
                     <!-- new content -->
                     <div class="tabs">
-                        <button class="tab" onclick="sendItGoStor('sendit')">Send it in</button>
-                        <button class="tab active" onclick="sendItGoStor('gostore')">Go in store</button>
+                        <button class="tab active fw-bold" onclick="sendItGoStor('sendit')">Send it in</button>
+                        <button class="tab fw-bold" onclick="sendItGoStor('gostore')">Go in store</button>
                     </div>
 
                     <div id="sendItTab">
@@ -1536,6 +1642,19 @@
             document.getElementById('deviceName2').textContent = deviceText;
 
             showView('view6');
+            
+        }
+
+         function proceedToVerifyDevice1() {
+            const brand = document.getElementById('brandInput').value.trim() || 'iPhone';
+            const model = document.getElementById('modelInput').value.trim() || '12';
+            const storage = document.getElementById('storageInput').value || '64';
+
+            const deviceText = `${brand} ${model} | ${storage} GB`;
+            document.getElementById('deviceName').textContent = deviceText;
+            document.getElementById('deviceName2').textContent = deviceText;
+
+            showView('view66');
         }
 
         function validateCheckboxes() {

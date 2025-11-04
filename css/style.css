@@ -2124,7 +2124,7 @@ label .required { color:red; }
 
 .close-btn {background: none;border: none;font-size: 24px;cursor: pointer;margin-left: auto;padding: 0;color: #000;}
 
-.popup-content {padding: 10px 30px 30px; max-height: 70vh;overflow: auto;}
+.popup-content {padding: 10px 30px 30px; max-height: 70vh;overflow: auto; scrollbar-width: thin!important; scrollbar-color: #88888861 #00000000!important;}
 
 .view {display: none;}
 
